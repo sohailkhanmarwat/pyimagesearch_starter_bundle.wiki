@@ -1,0 +1,1 @@
+This python code is implemented as in the  book of Adrian Rosebrock [Pyimagesearch](https://www.pyimagesearch.com/) Starter Bundle 
